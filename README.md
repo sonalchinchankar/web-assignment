@@ -1,1 +1,76 @@
-# web-assignment
+# Web Technology Lab Assignments
+
+This repository contains both **Programming Assignment 1** and **Programming Assignment 2**, structured for local testing and cloud deployment.
+
+## Project Structure
+
+```text
+web-assignment/
+├── .github/workflows/deploy-assignment1.yml   # Auto-deploy Assignment 1 to GitHub Pages
+├── render.yaml                                # Render cloud blueprint for Assignment 2 (PHP)
+├── assignment-1/                              # Assignment 1: Multi-page Resume & Bio-Data Website
+│   ├── index.html
+│   ├── resume.html
+│   ├── biodata.html
+│   ├── css/style.css
+│   └── js/main.js
+└── assignment-2/                              # Assignment 2: Online Application Form (HTML/CSS/JS/jQuery/PHP)
+    ├── index.php
+    ├── process.php
+    ├── css/style.css
+    ├── js/app.js
+    └── Dockerfile
+```
+
+---
+
+## Programming Assignment 1: Multi-Page Resume & Bio-Data Website
+
+**Location:** `assignment-1/`
+
+### Features
+- **3 linked semantic HTML5 pages:** `index.html` (Overview), `resume.html` (Resume), and `biodata.html` (Bio-Data).
+- **Responsive CSS3 styling** with light/dark theme toggle (`localStorage`) and `@media print` support for clean PDF printing.
+- **JavaScript + jQuery interactivity:** active navigation highlighting, mobile menu toggle, interactive skill category filtering (`All`, `Frontend`, `Backend & DB`, `Languages & Tools`), collapsible project cards, and smooth scroll-to-top.
+
+### Cloud Hosting Options (Assignment 1)
+1. **GitHub Pages (Recommended — workflow included):**
+   - Push this repository to GitHub (`main` branch).
+   - Open your GitHub repository **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+   - The workflow `.github/workflows/deploy-assignment1.yml` publishes `assignment-1/` automatically to `https://<username>.github.io/web-assignment/`.
+2. **Netlify / Vercel:**
+   - Connect your GitHub repository and set the **Publish / Root Directory** to `assignment-1`.
+
+---
+
+## Programming Assignment 2: Online Application / Registration Form (PHP)
+
+**Location:** `assignment-2/`
+
+### Features
+- **HTML5 Form (`index.php`):** Captures applicant name, email, 10-digit mobile number, date of birth, gender, program, semester, CGPA/percentage, technical interests, residential address, and declaration.
+- **JavaScript + jQuery (`js/app.js`):** Real-time client-side validation, one-click **Fill Sample Data** helper for testing, and AJAX (`$.ajax`) submission on button click.
+- **PHP Backend (`process.php`):** Validates and sanitizes all fields server-side (`htmlspecialchars`, `filter_var`, `DateTime`), generates a unique Reference ID (`APP-YYYY-XXXXXX`) and IST timestamp, and returns/renders a formatted, printable Application Receipt Card. Supports both AJAX JSON and direct HTML POST fallback.
+
+### Local Testing (Docker or PHP CLI)
+Using Docker:
+```powershell
+docker build -t web-assignment-2 ./assignment-2
+docker run --rm -p 8080:80 web-assignment-2
+```
+Then open `http://localhost:8080` in your browser.
+
+Or using PHP CLI / XAMPP:
+```powershell
+php -S localhost:8080 -t assignment-2
+```
+
+### Cloud Hosting Options (Assignment 2)
+1. **Render (Recommended — `render.yaml` & `Dockerfile` included):**
+   - Push this repository to GitHub.
+   - Sign in to [Render](https://render.com), click **New → Blueprint** (or **New → Web Service**), and select this repository.
+   - Render detects `render.yaml` / `assignment-2/Dockerfile`, builds the `php:8.3-apache` container, and gives you a live HTTPS URL.
+2. **Railway / Fly.io:**
+   - Point the service root / Dockerfile path to `assignment-2/Dockerfile`.
+3. **InfinityFree / Shared PHP Hosting:**
+   - Upload the contents of `assignment-2/` (`index.php`, `process.php`, `css/`, `js/`) into `htdocs/`.

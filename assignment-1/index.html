@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website featuring Resume and Bio-Data.">
+  <title>Sonal | Portfolio, Resume &amp; Bio-Data</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true">S</span>
+        <span>Sonal</span>
+      </a>
+
+      <ul class="nav-links" id="primaryNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline" id="themeToggle">Dark Mode</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">&#9776;</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card hero" aria-labelledby="hero-heading">
+      <div>
+        <span class="hero-eyebrow">Web Technology Assignment 1</span>
+        <h1 id="hero-heading">Computer Science &amp; Engineering Undergraduate</h1>
+        <p>
+          Welcome to my multi-page personal web portfolio built with semantic HTML5,
+          responsive CSS3, JavaScript, and jQuery. Explore my academic and technical
+          credentials in my Resume or view my formal personal profile in Bio-Data.
+        </p>
+        <div class="hero-cta">
+          <a href="resume.html" class="btn btn-primary">View Resume</a>
+          <a href="biodata.html" class="btn btn-outline">View Bio-Data</a>
+        </div>
+      </div>
+
+      <aside class="profile-summary-box" aria-label="Quick profile summary">
+        <div class="avatar-circle" aria-hidden="true">S</div>
+        <h2>Sonal</h2>
+        <p>B.E. Computer Science &amp; Engineering</p>
+        <p>Mangaluru, Karnataka, India</p>
+      </aside>
+    </section>
+
+    <section class="grid-3" aria-label="Highlights">
+      <article class="card">
+        <h2 class="section-title">Web Development</h2>
+        <p>
+          Building clean, accessible interfaces using HTML5, CSS3, JavaScript,
+          jQuery, and PHP with responsive layouts and structured validation.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2 class="section-title">Problem Solving</h2>
+        <p>
+          Strong foundation in data structures, algorithms, object-oriented
+          programming in Java and C++, and relational databases with MySQL.
+        </p>
+      </article>
+
+      <article class="card">
+        <h2 class="section-title">Cloud &amp; Tools</h2>
+        <p>
+          Experienced with Git, GitHub Pages, Netlify, Docker basics, and
+          deploying static and server-side web applications to the cloud.
+        </p>
+      </article>
+    </section>
+
+    <section class="card" aria-labelledby="pages-heading">
+      <h2 class="section-title" id="pages-heading">Website Pages</h2>
+      <div class="grid-2">
+        <article class="project-card">
+          <h3><a href="resume.html">1. Professional Resume</a></h3>
+          <p class="project-details">
+            Contains career objective, education table, interactive jQuery-filterable
+            technical skills, collapsible project descriptions, and print support.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <h3><a href="biodata.html">2. Formal Bio-Data</a></h3>
+          <p class="project-details">
+            Contains personal particulars, family details, languages known,
+            hobbies, academic summary, and formal declaration with signature block.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" class="btn btn-primary" id="backToTop" aria-label="Back to top">&uarr; Top</button>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="currentYear"></span> Sonal &middot; Multi-Page Resume &amp; Bio-Data Website</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

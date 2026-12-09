@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional Resume of Sonal.">
+  <title>Resume | Sonal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a class="brand" href="index.html">
+        <span class="brand-badge" aria-hidden="true">S</span>
+        <span>Sonal</span>
+      </a>
+
+      <ul class="nav-links" id="primaryNav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-Data</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline" id="themeToggle">Dark Mode</button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">&#9776;</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="doc-toolbar">
+      <a href="index.html" class="btn btn-outline">&larr; Back to Home</a>
+      <div class="nav-actions">
+        <a href="biodata.html" class="btn btn-outline">Open Bio-Data</a>
+        <button type="button" class="btn btn-primary" id="printBtn">Print / Save PDF</button>
+      </div>
+    </div>
+
+    <article class="card">
+      <header class="doc-header">
+        <div>
+          <h1>Sonal</h1>
+          <p class="doc-subtitle">B.E. Student in Computer Science &amp; Engineering</p>
+        </div>
+        <address>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:sonal@example.com">sonal@example.com</a></li>
+            <li><strong>Phone:</strong> +91 98765 43210</li>
+            <li><strong>Location:</strong> Mangaluru, Karnataka, India</li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/sonalchinchankar/web-assignment" target="_blank" rel="noopener noreferrer">github.com/sonalchinchankar/web-assignment</a></li>
+          </ul>
+        </address>
+      </header>
+
+      <section aria-labelledby="objective-heading">
+        <h2 class="section-title" id="objective-heading">Career Objective</h2>
+        <p>
+          Motivated Computer Science and Engineering undergraduate seeking an entry-level
+          software engineering or full-stack web development role where I can apply my
+          knowledge of HTML5, CSS3, JavaScript, jQuery, PHP, and database systems to
+          build reliable, user-friendly applications.
+        </p>
+      </section>
+
+      <section aria-labelledby="education-heading">
+        <h2 class="section-title" id="education-heading">Academic Qualifications</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Course / Degree</th>
+                <th scope="col">Institution</th>
+                <th scope="col">Board / University</th>
+                <th scope="col">Year</th>
+                <th scope="col">Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>B.E. in Computer Science &amp; Engineering</td>
+                <td>Canara Engineering College, Bantwal</td>
+                <td>VTU, Belagavi</td>
+                <td><time datetime="2023">2023</time> &ndash; Present</td>
+                <td>8.85 CGPA</td>
+              </tr>
+              <tr>
+                <td>Pre-University (II PUC - Science)</td>
+                <td>St. Aloysius PU College, Mangaluru</td>
+                <td>Karnataka PU Board</td>
+                <td><time datetime="2023">2023</time></td>
+                <td>92.4%</td>
+              </tr>
+              <tr>
+                <td>SSLC (Class X)</td>
+                <td>Canara High School, Mangaluru</td>
+                <td>KSEEB</td>
+                <td><time datetime="2021">2021</time></td>
+                <td>94.8%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="skills-heading">
+        <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+        <div class="filter-bar" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="frontend">Frontend</button>
+          <button type="button" class="filter-btn" data-filter="backend">Backend &amp; DB</button>
+          <button type="button" class="filter-btn" data-filter="tools">Languages &amp; Tools</button>
+        </div>
+
+        <ul class="skills-list">
+          <li class="skill-tag" data-category="frontend">HTML5 (Semantic Markup)</li>
+          <li class="skill-tag" data-category="frontend">CSS3 (Flexbox &amp; Grid)</li>
+          <li class="skill-tag" data-category="frontend">JavaScript (ES6+)</li>
+          <li class="skill-tag" data-category="frontend">jQuery 3.x</li>
+          <li class="skill-tag" data-category="backend">PHP 8</li>
+          <li class="skill-tag" data-category="backend">MySQL / SQL</li>
+          <li class="skill-tag" data-category="backend">RESTful Forms &amp; AJAX</li>
+          <li class="skill-tag" data-category="tools">Java</li>
+          <li class="skill-tag" data-category="tools">C / C++</li>
+          <li class="skill-tag" data-category="tools">Git &amp; GitHub</li>
+          <li class="skill-tag" data-category="tools">Cloud Hosting (GitHub Pages / Render)</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="projects-heading" style="margin-top: 1.5rem;">
+        <h2 class="section-title" id="projects-heading">
+          <span>Academic Projects</span>
+          <small style="font-size: 0.8rem; color: var(--text-muted); font-weight: 500;">Click a project header to toggle details</small>
+        </h2>
+
+        <article class="project-card">
+          <div class="project-header" tabindex="0">
+            <div>
+              <h3>Online Student Registration &amp; Application Portal</h3>
+              <span class="project-meta">HTML5, CSS3, JavaScript, jQuery, PHP</span>
+            </div>
+            <span class="btn btn-outline toggle-indicator">Hide</span>
+          </div>
+          <div class="project-details">
+            <p>
+              Developed an end-to-end online registration form with client-side validation
+              using jQuery, server-side sanitization in PHP, and dynamic formatted output
+              rendering with print support.
+            </p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-header" tabindex="0">
+            <div>
+              <h3>Campus Library Book Tracker</h3>
+              <span class="project-meta">Java, MySQL, JDBC</span>
+            </div>
+            <span class="btn btn-outline toggle-indicator">Hide</span>
+          </div>
+          <div class="project-details">
+            <p>
+              Built a catalog search and issue-return tracker supporting ISBN lookup,
+              due-date reminders, and student borrowing history reports.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section aria-labelledby="certs-heading">
+        <h2 class="section-title" id="certs-heading">Certifications &amp; Achievements</h2>
+        <ul>
+          <li>Responsive Web Design Certification &ndash; freeCodeCamp</li>
+          <li>Programming in Java &ndash; NPTEL Elite Certification</li>
+          <li>Participated in Smart India Hackathon (Internal College Round)</li>
+        </ul>
+      </section>
+    </article>
+  </main>
+
+  <button type="button" class="btn btn-primary" id="backToTop" aria-label="Back to top">&uarr; Top</button>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="currentYear"></span> Sonal &middot; <a href="index.html">Home</a> &middot; <a href="biodata.html">Bio-Data</a></p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
