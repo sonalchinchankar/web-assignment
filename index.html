@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web Technology Lab Assignments Portal — Assignment 1 (Resume & Bio-Data) and Assignment 2 (Online Registration Form in PHP).">
+  <title>Web Technology Assignments | Sonal</title>
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent: #0f766e;
+      --accent-soft: #ecfdf5;
+      --border: #e2e8f0;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #e0e7ff 0%, var(--bg) 300px);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 3rem 1.25rem;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 2.5rem;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      padding: 0.25rem 0.8rem;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.85rem, 3.5vw, 2.5rem);
+    }
+
+    .hero p {
+      margin: 0 auto;
+      max-width: 620px;
+      color: var(--muted);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+
+    .tag-blue {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .tag-teal {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .card h2 {
+      margin: 0 0 0.55rem;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.6rem 1.05rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: opacity 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    .btn-outline:hover {
+      background: #f8fafc;
+      opacity: 1;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 2.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 720px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <span class="eyebrow">Web Technology Lab</span>
+      <h1>Programming Assignments Portal</h1>
+      <p>
+        Created by <strong>Sonal</strong>. Access both Programming Assignment 1 and
+        Programming Assignment 2 from this unified cloud deployment.
+      </p>
+    </header>
+
+    <section class="grid" aria-label="Assignments">
+      <article class="card">
+        <div>
+          <span class="tag tag-blue">Assignment 1 &middot; 5 Marks</span>
+          <h2>Resume &amp; Bio-Data Website</h2>
+          <p>
+            Multi-page personal website built with semantic HTML5, responsive CSS3,
+            JavaScript, and jQuery featuring interactive skill filters, collapsible
+            project details, theme toggle, and print support.
+          </p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="assignment-1/index.html">Open Home</a>
+          <a class="btn btn-outline" href="assignment-1/resume.html">Resume</a>
+          <a class="btn btn-outline" href="assignment-1/biodata.html">Bio-Data</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <span class="tag tag-teal">Assignment 2 &middot; 5 Marks</span>
+          <h2>Online Registration Form (PHP)</h2>
+          <p>
+            Full-stack online application form built with HTML5, CSS3, JavaScript,
+            jQuery AJAX, and PHP backend validation that renders a formatted,
+            printable application summary on submission.
+          </p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-accent" href="assignment-2/index.php">Open Registration App</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <p>Sonal &middot; Hosted on Render (Apache + PHP 8.3)</p>
+    </footer>
+  </main>
+</body>
+</html>

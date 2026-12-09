@@ -6,8 +6,10 @@ This repository contains both **Programming Assignment 1** and **Programming Ass
 
 ```text
 web-assignment/
+├── index.html                                 # Unified portal linking Assignment 1 & Assignment 2
+├── Dockerfile                                 # Unified Apache + PHP 8.3 container for Render
+├── render.yaml                                # Render blueprint hosting both assignments under one URL
 ├── .github/workflows/deploy-assignment1.yml   # Auto-deploy Assignment 1 to GitHub Pages
-├── render.yaml                                # Render cloud blueprint for Assignment 2 (PHP)
 ├── assignment-1/                              # Assignment 1: Multi-page Resume & Bio-Data Website
 │   ├── index.html
 │   ├── resume.html
@@ -53,23 +55,26 @@ web-assignment/
 - **PHP Backend (`process.php`):** Validates and sanitizes all fields server-side (`htmlspecialchars`, `filter_var`, `DateTime`), generates a unique Reference ID (`APP-YYYY-XXXXXX`) and IST timestamp, and returns/renders a formatted, printable Application Receipt Card. Supports both AJAX JSON and direct HTML POST fallback.
 
 ### Local Testing (Docker or PHP CLI)
-Using Docker:
+Using Docker (serves both assignments via the portal):
 ```powershell
-docker build -t web-assignment-2 ./assignment-2
-docker run --rm -p 8080:80 web-assignment-2
+docker build -t web-assignment-portal .
+docker run --rm -p 8080:80 web-assignment-portal
 ```
 Then open `http://localhost:8080` in your browser.
 
 Or using PHP CLI / XAMPP:
 ```powershell
-php -S localhost:8080 -t assignment-2
+php -S localhost:8080
 ```
 
-### Cloud Hosting Options (Assignment 2)
-1. **Render (Recommended — `render.yaml` & `Dockerfile` included):**
+### Cloud Hosting Options (Unified Portal — Assignment 1 & 2 Together)
+1. **Render (Recommended — `render.yaml` & root `Dockerfile` included):**
    - Push this repository to GitHub.
-   - Sign in to [Render](https://render.com), click **New → Blueprint** (or **New → Web Service**), and select this repository.
-   - Render detects `render.yaml` / `assignment-2/Dockerfile`, builds the `php:8.3-apache` container, and gives you a live HTTPS URL.
+   - Sign in to [Render](https://render.com), click **New → Blueprint** (or **New → Web Service** using Docker with Context `.` and Dockerfile Path `./Dockerfile`), and select this repository.
+   - Your single Render URL serves:
+     - `/` → Portal page (`index.html`)
+     - `/assignment-1/` → Assignment 1 (Resume & Bio-Data)
+     - `/assignment-2/` → Assignment 2 (Online Registration Form in PHP)
 2. **Railway / Fly.io:**
    - Point the service root / Dockerfile path to `assignment-2/Dockerfile`.
 3. **InfinityFree / Shared PHP Hosting:**

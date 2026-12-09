@@ -1,8 +1,8 @@
 services:
   - type: web
-    name: web-assignment-2-php
+    name: web-assignment-portal
     runtime: docker
-    dockerfilePath: ./assignment-2/Dockerfile
-    dockerContext: ./assignment-2
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
     plan: free
     autoDeploy: true
